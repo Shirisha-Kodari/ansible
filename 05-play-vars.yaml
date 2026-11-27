@@ -1,7 +1,7 @@
 - name: play level variables
   hosts: localhost
   connection: local
-  vars:
+  vars: 
     COURSE: Ansible # equal to COURSE=Ansible in shell, shell we refer $VAR or ${VAR}
     DURATION: 10HR
     TRAINER: Sivakumar
