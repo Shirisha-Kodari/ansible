@@ -6,7 +6,7 @@
     DURATION: 10HR
     TRAINER: Sivakumar
   tasks: 
-  - name: print course information      
+  - name: print course information       
     ansible.builtin.debug:  
        msg: "Hello {{ COURSE }}, Course Duration: {{ DURATION }}, Trainer is {{ TRAINER }}" 
 
