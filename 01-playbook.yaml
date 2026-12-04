@@ -2,7 +2,7 @@
 #   hosts: frontend
 #   tasks: #list of tasks  
 #   - name: ping the server
-#     ansible.builtin.ping:  # command     
+#     ansible.builtin.ping:  # command      
    
 - name: server 
   # hosts: localhost
