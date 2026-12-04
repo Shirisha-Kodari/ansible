@@ -8,6 +8,6 @@
   # hosts: localhost
   hosts: ansible  
   tasks: 
-  - name: ping the server       
+  - name: ping the server        
     ansible.builtin.ping:                  
   
