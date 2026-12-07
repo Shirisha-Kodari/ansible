@@ -1,4 +1,4 @@
-- name: nginx install and run    
+- name: nginx install and run     
   hosts: frontend  #[frontend] mention inventort.ini    
   become: yes # sudo access       
   tasks:             
