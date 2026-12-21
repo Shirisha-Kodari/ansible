@@ -1,4 +1,4 @@
-- hosts: webservers
+- hosts: webservers 
   become: yes
   serial: 2
 
