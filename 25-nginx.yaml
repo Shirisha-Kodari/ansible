@@ -11,7 +11,7 @@
     - name: Start Nginx
       service:
         name: nginx
-        state: started
+        state: started 
 
     - name: Enable Nginx
       service:
