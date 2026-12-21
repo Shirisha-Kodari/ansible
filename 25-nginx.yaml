@@ -10,7 +10,7 @@
  
     - name: Start Nginx
       service: 
-        name: nginx
+        name: nginx 
         state: started 
 
     - name: Enable Nginx
