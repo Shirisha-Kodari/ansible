@@ -6,7 +6,7 @@
     - name: Install Nginx  
       yum:
         name: nginx
-        state: present
+        state: present 
  
     - name: Start Nginx
       service: 
