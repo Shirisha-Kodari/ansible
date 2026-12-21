@@ -3,7 +3,7 @@
   serial: 2
 
   tasks: 
-    - name: Install Nginx 
+    - name: Install Nginx  
       yum:
         name: nginx
         state: present
