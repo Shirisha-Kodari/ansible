@@ -3,7 +3,7 @@
   become: yes # sudo access           
   tasks:              
     - name: install nginx server #first task install nginx                 
-        name: nginx
+        name: nginx 
         state: present  
  
     - name: start nginx  
